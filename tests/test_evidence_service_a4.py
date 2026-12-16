@@ -837,7 +837,7 @@ class TestPolicyEnforcement:
                 published_at=datetime.now(timezone.utc),
                 retrieved_at=datetime.now(timezone.utc),
                 reliability_tier=3,
-                is_audited=True,  # Mark as audited to pass that check
+                is_audited=True, 
             ),
             reliability=EvidenceReliability(
                 overall_score=Decimal("0.60"),  # Below threshold
