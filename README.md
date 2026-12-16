@@ -540,15 +540,7 @@ python -c "import weasyprint; print('PDF support enabled')"
 docker-compose up -d
 ```
 
-### 2. Verify all services are healthy
-
-```bash
-for port in 8000 8001 8002 8003 8004 8005 8006 8007; do
-  echo "Port $port: $(curl -s http://localhost:$port/health | jq -r .status)"
-done
-```
-
-### 3. Register a solvency claim
+### 2. Register a solvency claim
 
 ```bash
 curl -X POST http://localhost:8000/v1/claims \
